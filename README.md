@@ -1,8 +1,17 @@
 # HA Buton Paneli
 
+[![Platform](https://img.shields.io/badge/platform-ESP8266-1a1a2e)](https://www.espressif.com/en/products/socs/esp8266)
+[![Framework](https://img.shields.io/badge/framework-Arduino-00979D)](https://www.arduino.cc/)
+[![Board](https://img.shields.io/badge/board-Wemos%20D1%20Mini-2b5ea7)](https://www.wemos.cc/)
+[![MQTT](https://img.shields.io/badge/protocol-MQTT-660066)](https://mqtt.org/)
+[![Home Assistant](https://img.shields.io/badge/Home%20Assistant-MQTT%20Discovery-41BDF5)](https://www.home-assistant.io/)
+[![License: MIT](https://img.shields.io/badge/license-MIT-brightgreen)](LICENSE)
+
 Wemos D1 Mini (ESP8266) tabanlı, 4 fiziksel butonu **MQTT üzerinden Home Assistant'a otomatik tanıtan** basit bir buton paneli. Butona basıldığında Home Assistant'ta bir "buton basıldı" olayı (event) tetiklenir ve bu olay otomasyonlarda kullanılabilir (ışık açma/kapatma, sahne çalıştırma, herhangi bir HA aksiyonu vb.).
 
 Cihaz herhangi bir ek yapılandırma gerektirmeden, açılır açılmaz Home Assistant'ta **"Buton Paneli"** adında bir cihaz ve altında 4 adet buton varlığı (entity) olarak belirir (MQTT Discovery).
+
+![Çalışma mantığı](assets/architecture-diagram.svg)
 
 ## Özellikler
 
@@ -22,6 +31,8 @@ Cihaz herhangi bir ek yapılandırma gerektirmeden, açılır açılmaz Home Ass
 ### Bağlantı Şeması
 
 Her butonun bir ucu ilgili pine, diğer ucu **GND**'ye bağlanır. Dahili pull-up dirençleri yazılım tarafından etkinleştirildiği için harici direnç kullanmanıza gerek yoktur.
+
+![Bağlantı şeması](assets/wiring-diagram.svg)
 
 | Buton | Wemos Pini | GPIO |
 |---|---|---|

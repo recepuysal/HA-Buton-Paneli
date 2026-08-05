@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 460" font-family="Segoe UI, Arial, sans-serif">
+  <rect x="0" y="0" width="820" height="460" fill="#ffffff"/>
+
+  <text x="140" y="40" text-anchor="middle" font-size="20" font-weight="bold" fill="#1a1a2e">Wemos D1 Mini</text>
+  <text x="140" y="62" text-anchor="middle" font-size="13" fill="#555">(ESP8266)</text>
+
+  <rect x="60" y="90" width="160" height="320" rx="10" fill="#eef3fb" stroke="#2b5ea7" stroke-width="2"/>
+  <rect x="125" y="72" width="30" height="20" fill="#c9d6e8" stroke="#2b5ea7" stroke-width="1.5"/>
+  <text x="140" y="86" text-anchor="middle" font-size="9" fill="#555">USB</text>
+
+  <!-- Pins -->
+  <g font-size="15" fill="#1a1a2e">
+    <circle cx="220" cy="140" r="4" fill="#2b5ea7"/>
+    <text x="205" y="145" text-anchor="end">D1</text>
+
+    <circle cx="220" cy="190" r="4" fill="#2b5ea7"/>
+    <text x="205" y="195" text-anchor="end">D2</text>
+
+    <circle cx="220" cy="240" r="4" fill="#2b5ea7"/>
+    <text x="205" y="245" text-anchor="end">D5</text>
+
+    <circle cx="220" cy="290" r="4" fill="#2b5ea7"/>
+    <text x="205" y="295" text-anchor="end">D6</text>
+
+    <circle cx="220" cy="390" r="4" fill="#a33"/>
+    <text x="205" y="395" text-anchor="end" font-weight="bold" fill="#a33">GND</text>
+  </g>
+
+  <!-- Signal wires to buttons -->
+  <g stroke="#2b5ea7" stroke-width="2" fill="none">
+    <line x1="224" y1="140" x2="395" y2="140"/>
+    <line x1="224" y1="190" x2="395" y2="190"/>
+    <line x1="224" y1="240" x2="395" y2="240"/>
+    <line x1="224" y1="290" x2="395" y2="290"/>
+  </g>
+
+  <!-- Buttons -->
+  <g>
+    <rect x="395" y="123" width="90" height="34" rx="6" fill="#ffffff" stroke="#1a1a2e" stroke-width="2"/>
+    <text x="440" y="145" text-anchor="middle" font-size="13" fill="#1a1a2e">BUTON 1</text>
+
+    <rect x="395" y="173" width="90" height="34" rx="6" fill="#ffffff" stroke="#1a1a2e" stroke-width="2"/>
+    <text x="440" y="195" text-anchor="middle" font-size="13" fill="#1a1a2e">BUTON 2</text>
+
+    <rect x="395" y="223" width="90" height="34" rx="6" fill="#ffffff" stroke="#1a1a2e" stroke-width="2"/>
+    <text x="440" y="245" text-anchor="middle" font-size="13" fill="#1a1a2e">BUTON 3</text>
+
+    <rect x="395" y="273" width="90" height="34" rx="6" fill="#ffffff" stroke="#1a1a2e" stroke-width="2"/>
+    <text x="440" y="295" text-anchor="middle" font-size="13" fill="#1a1a2e">BUTON 4</text>
+  </g>
+
+  <!-- Button to GND bus -->
+  <g stroke="#a33" stroke-width="2" fill="none">
+    <line x1="485" y1="140" x2="560" y2="140"/>
+    <line x1="485" y1="190" x2="560" y2="190"/>
+    <line x1="485" y1="240" x2="560" y2="240"/>
+    <line x1="485" y1="290" x2="560" y2="290"/>
+    <line x1="560" y1="140" x2="560" y2="390"/>
+    <line x1="560" y1="390" x2="224" y2="390"/>
+  </g>
+  <text x="600" y="360" font-size="13" fill="#a33" font-weight="bold">GND hattı (ortak)</text>
+
+  <text x="410" y="420" text-anchor="middle" font-size="13" fill="#555">
+    Her butonun bir ucu ilgili pine, diğer ucu ortak GND hattına bağlanır.
+  </text>
+  <text x="410" y="440" text-anchor="middle" font-size="13" fill="#555">
+    Dahili pull-up dirençleri kullanıldığı için harici direnç gerekmez.
+  </text>
+</svg>
